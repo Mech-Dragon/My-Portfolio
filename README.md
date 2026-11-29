@@ -1,30 +1,76 @@
-# Muhammad Tayyab Arif — Mechanical Engineering Portfolio
+# Muhammad Tayyab Arif
+### Mechanical Design & Product Development Engineer
 
-A responsive Astro website for a personal engineering portfolio.
+A responsive, dark-themed engineering portfolio built with **Astro**, showcasing mechanical design, electromechanical packaging, product development, engineering analysis, manufacturing, reliability and quality engineering capabilities.
 
-## Requirements
-- Node.js LTS (includes npm)
+## Technology
+- **Framework:** Astro
+- **Styling:** CSS
+- **Runtime:** Node.js LTS (includes npm)
+- **Version control:** Git & GitHub
 
-## Run locally
+## Run Locally
+
+Clone the repository and navigate to the project directory:
+
+```bash
+git clone https://github.com/Mech-Dragon/My-Portfolio.git
+cd My-Portfolio
+```
+
+Install dependencies and start the development server:
+
 ```bash
 npm install
 npm run dev
 ```
-Open the local URL printed by Astro (normally http://localhost:4321).
 
-## Production build
+Open the local URL printed by Astro (normally `http://localhost:4321`).
+
+## Production Build
+
+Build the website:
+
 ```bash
 npm run build
+```
+
+Preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-## Project structure
-- `src/pages/index.astro` — homepage content and project data
-- `src/styles/global.css` — visual design and responsive layout
-- `public/projects/` — selected project visuals used in the featured carousel and project archive
+## Project Structure
 
-## Content notes
-- Project visuals are authentic images from the engineer’s own project archive; no stock or AI-generated project imagery is used.
-- The three externally linked product references provide public context for products associated with the engineer’s design contributions. Detailed case studies should reflect only confirmed individual responsibilities.
-- Standards and methodologies are presented as technical competencies and working knowledge, not personal certifications or organizational accreditation. Confirm project-specific applicability and editions before committing to deliverables.
-- Review all project descriptions, permissions and client confidentiality before public deployment.
+- `src/pages/index.astro` — homepage content, project data and page structure
+- `src/styles/global.css` — visual design, styling and responsive layout
+- `public/projects/` — project visuals used in the featured carousel and project archive
+- `public/` — static assets served directly by the website
+
+## Portfolio Content
+
+The portfolio presents experience and capabilities across:
+
+- Mechanical Design & Product Development
+- Electromechanical Packaging
+- Power Electronics & Industrial Systems
+- CAD, CAE, FEA & CFD
+- Reliability & Quality Engineering
+- Manufacturing & Product Industrialization
+- Systems Engineering, PDM & PLM
+
+## Project Documentation & Attribution
+
+- Project visuals are authentic images from the engineer's own project archive. No stock or AI-generated project imagery is used.
+- Externally linked product references provide public context for products associated with the engineer's design contributions.
+- Project descriptions should reflect only confirmed individual responsibilities and contributions, not imply ownership of entire products or programs.
+- Standards and methodologies are presented as technical competencies and working knowledge, not personal certifications or organizational accreditation.
+- Confirm project-specific applicability and editions of standards before using them in engineering deliverables.
+- Review project descriptions, image permissions and client confidentiality before public deployment.
+
+## Deployment
+
+The project can be deployed through static hosting platforms that support Astro, including Cloudflare Pages.
+
+**Repository:** https://github.com/Mech-Dragon/My-Portfolio
